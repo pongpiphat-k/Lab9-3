@@ -1,10 +1,10 @@
-package se331.lab9backend.controller;
+package se331.lab9backend.rest.controller;
 
 import org.springframework.web.bind.annotation.*;
-import se331.lab9backend.DTO.AuctionItemDto;
-import se331.lab9backend.DTO.Mappers;
-import se331.lab9backend.entity.AuctionItemType;
-import se331.lab9backend.service.AuctionItemService;
+import se331.lab9backend.rest.DTO.AuctionItemDto;
+import se331.lab9backend.rest.DTO.Mappers;
+import se331.lab9backend.rest.entity.AuctionItemType;
+import se331.lab9backend.rest.service.AuctionItemService;
 
 import java.math.BigDecimal;
 import java.util.List;

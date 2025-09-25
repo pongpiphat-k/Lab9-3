@@ -1,7 +1,7 @@
-package se331.lab9backend.DTO;
+package se331.lab9backend.rest.DTO;
 
 
-import se331.lab9backend.entity.AuctionItem;
+import se331.lab9backend.rest.entity.AuctionItem;
 
 public class Mappers {
     public static AuctionItemDto toDto(AuctionItem a){

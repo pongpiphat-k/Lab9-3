@@ -1,16 +1,9 @@
-
 spring:
-  application:
-    name: Lab9-backend
   datasource:
     url: jdbc:mysql://localhost:3308/auction?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Bangkok
-    username: root
-    password: password
+    username: auction         # or root
+    password: auction         # or password
   jpa:
-    hibernate:
-      ddl-auto: update
-    properties:
-      hibernate:
-      format_sql: true
-server:
-  port: 8080
+    hibernate.ddl-auto: update
+    show-sql: true
+

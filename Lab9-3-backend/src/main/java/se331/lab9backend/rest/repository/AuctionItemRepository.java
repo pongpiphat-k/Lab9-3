@@ -1,10 +1,10 @@
-package se331.lab9backend.repository;
+package se331.lab9backend.rest.repository;
 
 
 import org.springframework.data.jpa.repository.*;
 import org.springframework.data.repository.query.Param;
-import se331.lab9backend.entity.AuctionItem;
-import se331.lab9backend.entity.AuctionItemType;
+import se331.lab9backend.rest.entity.AuctionItem;
+import se331.lab9backend.rest.entity.AuctionItemType;
 
 import java.math.BigDecimal;
 import java.util.List;

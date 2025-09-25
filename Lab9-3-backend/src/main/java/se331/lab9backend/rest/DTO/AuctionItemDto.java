@@ -1,6 +1,6 @@
-package se331.lab9backend.DTO;
+package se331.lab9backend.rest.DTO;
 
-import se331.lab9backend.entity.AuctionItemType;
+import se331.lab9backend.rest.entity.AuctionItemType;
 
 import java.math.BigDecimal;
 

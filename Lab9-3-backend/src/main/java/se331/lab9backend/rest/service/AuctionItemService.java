@@ -1,8 +1,8 @@
-package se331.lab9backend.service;
+package se331.lab9backend.rest.service;
 import org.springframework.stereotype.Service;
-import se331.lab9backend.entity.AuctionItem;
-import se331.lab9backend.entity.AuctionItemType;
-import se331.lab9backend.repository.AuctionItemRepository;
+import se331.lab9backend.rest.entity.AuctionItem;
+import se331.lab9backend.rest.entity.AuctionItemType;
+import se331.lab9backend.rest.repository.AuctionItemRepository;
 
 import java.math.BigDecimal;
 import java.util.List;
